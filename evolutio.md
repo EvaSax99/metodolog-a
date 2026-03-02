@@ -12,6 +12,8 @@ Para **experimentar y hacer pruebas**, usarás **ramas aparte** que **nunca** se
 
 
 OOWWOWOWOWOWOWOWOOWOWOWOWOWO
+0000000000000000000000000000000
+000000000000000000000000000000000
 
 
 ## 🥇 Regla de oro
