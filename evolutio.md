@@ -8,6 +8,12 @@ Para **experimentar y hacer pruebas**, usarás **ramas aparte** que **nunca** se
 
 ---
 
+
+
+
+OOWWOWOWOWOWOWOWOOWOWOWOWOWO
+
+
 ## 🥇 Regla de oro
 
 - **`main` = Código que se hace en clase y commit tuyo al final de cada video**  
