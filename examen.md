@@ -11,7 +11,5 @@ Todo lo que entra en el examen sale de esos dos vídeos.
 
 ---
 
-## 📝 Tipo de preguntas
+## 📝 Sin preguntas y sin respuestas
 
-- Preguntas de seleccionar opciones
-- Preguntas cortas (escribir, corregir o explicar código).
